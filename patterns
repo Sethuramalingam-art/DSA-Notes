@@ -1,0 +1,25 @@
+palindrome array -> charcode/ two pointers
+palidrome LL -> Stack push and pop comparision
+
+intersection of array -> sort both array and compare two pointers 
+intersection of LL -> 
+
+
+balanced brackets => stack
+dail temp => stack with empty array fill
+next greater element => stack with map
+
+detect cycle LL=> slow/fast pointer
+middle cycle=> slow/fast pointer
+reverse cycle=> slow/fast pointer
+
+detect cycle 2 => slow/fast pointer and pointer = head loop
+
+container water => two pointer with low height value * width
+boats => greedy algo => low value added to count
+
+find first and last occurance element => two pointers
+merge sort => 0tomid and mid
+continous array => sliding window => map with -1 
+
+fruits into baskets => 
