@@ -1,0 +1,3 @@
+Added a JS module declaration file at src/global.d.ts => declare module "*.js";
+What this solves:
+TypeScript now accepts JS imports in this project, so the error about missing declaration file for store.js is gone.
