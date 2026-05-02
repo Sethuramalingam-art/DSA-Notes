@@ -14,6 +14,8 @@ detect cycle LL=> slow/fast pointer
 middle cycle=> slow/fast pointer
 reverse cycle=> 3 pointer prev, current, next
 remove nth node => slow/ fast pointer with dummy nodes
+remove all duplicate nodes => create dummy and 
+merge sorted LL => create dummy assign to prev and compare curr1 and curr2 assign to prev .next and asusual merge sort
 
 detect cycle 2 => slow/fast pointer and pointer = head loop
 
