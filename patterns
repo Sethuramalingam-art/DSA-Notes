@@ -17,6 +17,7 @@ remove nth node => slow/ fast pointer with dummy nodes
 remove all duplicate nodes => create dummy and 
 merge sorted LL => create dummy assign to prev and compare curr1 and curr2 assign to prev .next and asusual merge sort
 rotate LL=> slow fast pointer like remove knodes
+swap node => 2 pointer with dummy
 
 detect cycle 2 => slow/fast pointer and pointer = head loop
 
